@@ -1,0 +1,99 @@
+Project 06: Cloud Security Risk Assessment
+
+1. Introduction
+
+A cloud security risk assessment identifies possible threats and weaknesses in a cloud environment. It helps organisations understand risks and choose appropriate security controls.
+
+This assessment uses a fictional small business that stores customer information in the cloud.
+
+2. Identified Cloud Security Risks
+
+Risk| Likelihood| Impact
+Weak passwords| High| High
+Unauthorised account access| Medium| High
+Misconfigured cloud storage| Medium| High
+Data loss| Medium| High
+Malware infection| Medium| Medium
+
+Note: These ratings are illustrative estimates for this fictional scenario.
+
+3. Risk Analysis
+
+Risk 1: Weak Passwords
+
+Weak passwords may allow unauthorised people to access cloud accounts.
+
+Recommended controls:
+
+- Use strong, unique passwords.
+- Enable multi-factor authentication.
+- Encourage secure password management.
+
+Risk 2: Unauthorised Account Access
+
+Users may receive permissions they do not need.
+
+Recommended controls:
+
+- Apply least-privilege access.
+- Review user permissions regularly.
+- Remove access when it is no longer required.
+
+Risk 3: Misconfigured Cloud Storage
+
+Incorrect storage settings may expose confidential information.
+
+Recommended controls:
+
+- Restrict public access where it is not required.
+- Review storage permissions.
+- Monitor configuration changes.
+
+Risk 4: Data Loss
+
+Accidental deletion or system failures may result in lost information.
+
+Recommended controls:
+
+- Schedule regular backups.
+- Test data restoration.
+- Protect backup access.
+
+Risk 5: Malware Infection
+
+Malware may affect devices or information connected to cloud services.
+
+Recommended controls:
+
+- Keep software updated.
+- Use reputable security software.
+- Train users to recognise suspicious files and messages.
+
+4. Risk Management Priorities
+
+The business should prioritise risks with high potential impact.
+
+Priority actions:
+
+1. Enable multi-factor authentication.
+2. Review access permissions.
+3. Secure cloud storage configurations.
+4. Establish backup and recovery procedures.
+5. Monitor suspicious activity.
+
+5. Key Lessons
+
+A cloud security risk assessment helps organisations:
+
+- Identify security weaknesses.
+- Understand possible business impacts.
+- Prioritise security improvements.
+- Select suitable security controls.
+- Protect business and customer information.
+
+6. Conclusion
+
+Regular cloud security risk assessments help organisations identify potential threats before they become serious problems. Security controls should be reviewed and improved as the cloud environment changes.
+
+Project type: Fictional cloud security risk assessment
+Status: Completed learning exercise
