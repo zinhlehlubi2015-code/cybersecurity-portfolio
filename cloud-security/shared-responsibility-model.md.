@@ -1,0 +1,78 @@
+Project 05: Cloud Security Shared Responsibility Model
+
+1. Introduction
+
+The Shared Responsibility Model explains how cloud security responsibilities are divided between a cloud service provider and its customer.
+
+Both parties have responsibilities to protect cloud environments, data, applications and systems.
+
+2. Responsibilities of the Cloud Provider
+
+The cloud provider is generally responsible for protecting the infrastructure that supports its cloud services.
+
+Examples include:
+
+- Physical data centre security.
+- Physical servers and networking equipment.
+- Infrastructure maintenance.
+- Physical access controls.
+- Security of the underlying cloud infrastructure.
+
+3. Responsibilities of the Customer
+
+Customers are responsible for securing the resources and information they manage in the cloud.
+
+Examples include:
+
+- Creating strong passwords.
+- Managing user access permissions.
+- Protecting sensitive information.
+- Configuring security settings correctly.
+- Monitoring account activity.
+- Applying updates where responsibility belongs to the customer.
+
+4. Shared Responsibility Across Cloud Service Models
+
+Infrastructure as a Service (IaaS)
+
+The provider manages the physical infrastructure, while the customer manages operating systems, applications, data and access configurations.
+
+Platform as a Service (PaaS)
+
+The provider manages the infrastructure and platform. The customer remains responsible for their applications, data and user access.
+
+Software as a Service (SaaS)
+
+The provider manages the application and underlying infrastructure. Customers remain responsible for matters such as account security, user permissions and the information they upload.
+
+5. Example Security Scenario
+
+A small business stores customer information using a cloud-based service.
+
+Potential security risks include:
+
+- Weak user passwords.
+- Excessive user permissions.
+- Incorrect security configurations.
+- Unauthorised access to customer information.
+
+Recommended security measures:
+
+- Enable multi-factor authentication.
+- Apply least-privilege access.
+- Review user permissions regularly.
+- Monitor account activity.
+- Protect sensitive customer information.
+
+6. Key Lessons
+
+The Shared Responsibility Model teaches that using a cloud provider does not mean the customer has no security responsibilities.
+
+Understanding these responsibilities helps organisations reduce security risks and protect their information.
+
+7. Conclusion
+
+Cloud security requires cooperation between the cloud provider and the customer. Both parties must understand and fulfil their responsibilities to maintain a secure cloud environment.
+
+Project type: Educational cloud security assessment
+Status: Completed learning exercise
