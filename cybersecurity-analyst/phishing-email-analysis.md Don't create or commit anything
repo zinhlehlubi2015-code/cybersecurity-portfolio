@@ -1,0 +1,33 @@
+# Phishing Email Analysis
+
+## 1. Project Overview
+This project demonstrates how to identify and analyse potential phishing emails.
+
+## 2. Objective
+To understand common phishing indicators and improve email security awareness.
+
+## 3. Phishing Indicators
+- Suspicious sender addresses
+- Urgent or threatening language
+- Unexpected attachments
+- Suspicious links
+- Requests for personal information
+- Spelling and grammar errors
+
+## 4. Analysis Process
+1. Review the sender's email address.
+2. Examine the subject line.
+3. Identify suspicious language.
+4. Inspect links without opening them.
+5. Check for unexpected attachments.
+6. Document all findings.
+
+## 5. Security Recommendations
+- Never share passwords through email.
+- Verify unexpected requests through official channels.
+- Avoid opening suspicious attachments.
+- Report suspected phishing emails.
+- Enable multi-factor authentication.
+
+## 6. Conclusion
+Recognising phishing indicators helps reduce cybersecurity risks and protect sensitive information.
