@@ -1,0 +1,39 @@
+# Cybersecurity Risk Assessment
+
+## 1. Project Overview
+This project demonstrates how to identify, assess, and manage common cybersecurity risks.
+
+## 2. Objective
+To understand potential security threats and recommend measures to reduce organisational risks.
+
+## 3. Identified Risks
+
+### Weak Passwords
+Risk: Unauthorised access to user accounts.
+
+Recommendation: Use strong passwords and multi-factor authentication.
+
+### Phishing Attacks
+Risk: Employees may expose sensitive information through fraudulent emails.
+
+Recommendation: Provide cybersecurity awareness training.
+
+### Unpatched Software
+Risk: Attackers may exploit known software vulnerabilities.
+
+Recommendation: Apply security updates regularly.
+
+### Unauthorised Access
+Risk: Confidential information may be accessed by unauthorised users.
+
+Recommendation: Apply role-based access controls.
+
+## 4. Risk Management
+- Identify potential threats.
+- Assess their likelihood and impact.
+- Prioritise high-risk issues.
+- Implement security controls.
+- Review risks regularly.
+
+## 5. Conclusion
+Regular risk assessments help organisations protect information, reduce vulnerabilities, and improve their overall security posture.
